@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-17",
-  "asOfMarket": "2026-12-17",
-  "asOfMacro": "2026-12-18",
-  "generatedAtISO": "2026-12-18T21:43:35.100903Z",
+  "asOf": "2026-12-18",
+  "asOfMarket": "2026-12-18",
+  "asOfMacro": "2026-12-21",
+  "generatedAtISO": "2026-12-22T00:13:49.991169Z",
   "horizonMonths": 12,
   "warnings": [
     "macro_asof_newer_than_market"
@@ -38,18 +38,18 @@
       "Nominal com âncora IPEAData: curva LTN 1m/3m/6m/12m (lookback=5d, minLag=1d, alpha=0.10, alphaCap=0.10)."
     ],
     "returnDefinition": {
-      "expReturn12mPct": "nominal_estimated (for real: (1+real)*(1+ipca_12m)-1)",
-      "expReturn12mRealPct": "real_price_only",
-      "expReturn12mNominalPct": "nominal_estimated",
-      "expTotalReturn12mPct": "nominal_estimated (for real: (1+real)*(1+ipca_12m)-1)",
+      "expReturn12mPct": "nominal_price_plus_cashflows_without_reinvestment",
+      "expReturn12mRealPct": "real_price_plus_cashflows_without_reinvestment",
+      "expReturn12mNominalPct": "nominal_price_plus_cashflows_without_reinvestment",
+      "expTotalReturn12mPct": "nominal_price_plus_cashflows_reinvested",
       "expTotalReturn12mRealPct": "real_price_plus_cashflows_reinvested",
-      "expTotalReturn12mNominalPct": "nominal_estimated"
+      "expTotalReturn12mNominalPct": "nominal_price_plus_cashflows_reinvested"
     }
   },
   "macro": {
-    "asOf": "2026-12-18",
-    "generatedAtISO": "2026-12-18T21:43:13.697481Z",
-    "ipca_12m": 5.4609,
+    "asOf": "2026-12-21",
+    "generatedAtISO": "2026-12-22T00:13:23.336338Z",
+    "ipca_12m": 5.5282,
     "yearsCovered": [
       2026,
       2027
@@ -69,37 +69,37 @@
         },
         "2027": {
           "Indicador": "Selic",
-          "Data": "2026-12-11",
+          "Data": "2026-12-18",
           "DataReferencia": "2027",
-          "Media": 12.9143,
-          "Mediana": 13.0,
-          "Minimo": 10.5,
+          "Media": 12.9245,
+          "Mediana": 12.75,
+          "Minimo": 11.0,
           "Maximo": 15.0,
-          "numeroRespondentes": 143,
+          "numeroRespondentes": 149,
           "baseCalculo": 0
         }
       },
       "ipca": {
         "2026": {
           "Indicador": "IPCA",
-          "Data": "2026-12-11",
+          "Data": "2026-12-18",
           "DataReferencia": "2026",
-          "Media": 5.1831,
-          "Mediana": 5.2,
+          "Media": 5.1991,
+          "Mediana": 5.2028,
           "Minimo": 4.8372,
           "Maximo": 5.49,
-          "numeroRespondentes": 145,
+          "numeroRespondentes": 149,
           "baseCalculo": 0
         },
         "2027": {
           "Indicador": "IPCA",
-          "Data": "2026-12-11",
+          "Data": "2026-12-18",
           "DataReferencia": "2027",
-          "Media": 5.3099,
-          "Mediana": 5.3188,
+          "Media": 5.3632,
+          "Mediana": 5.3765,
           "Minimo": 3.5046,
-          "Maximo": 6.5002,
-          "numeroRespondentes": 145,
+          "Maximo": 6.4797,
+          "numeroRespondentes": 149,
           "baseCalculo": 0
         }
       }
@@ -109,42 +109,42 @@
     "nominal": {
       "tau": 1.8000000000000003,
       "beta_asOf": [
-        14.419748755158317,
-        -1.2224439290040638,
+        14.300056506306216,
+        -1.2136611914141011,
         0.0
       ],
       "beta_12m": [
-        14.449867450966533,
-        -1.485922255016435,
+        14.333414329179265,
+        -1.4890271708247087,
         0.0
       ]
     },
     "real": {
-      "tau": 1.1163025210084034,
+      "tau": 1.1114285714285714,
       "beta_asOf": [
-        7.005770455506009,
-        -45.87163009843067,
-        49.1685656948919
+        7.035039361955161,
+        -45.69063320092464,
+        48.70940579652285
       ],
       "beta_12m": [
-        7.027373659386575,
-        -45.217269349251424,
-        48.609023871942405
+        7.041244717642745,
+        -45.23774580977255,
+        48.38629604866676
       ]
     }
   },
   "bonds": {
     "Tesouro Prefixado 2029|01-01-2029": {
-      "y0": 13.67,
-      "y12m": 13.658280000000001,
-      "pu0": 772.365,
-      "pu12m": 877.9647293424604,
-      "expReturn12mPct": 13.672257202548055,
-      "expTotalReturn12mPct": 13.672257202548055,
-      "expReturn12mRealPct": 13.672257202548055,
-      "expTotalReturn12mRealPct": 13.672257202548055,
-      "expReturn12mNominalPct": 13.672257202548055,
-      "expTotalReturn12mNominalPct": 13.672257202548055,
+      "y0": 13.559999999999999,
+      "y12m": 13.55209,
+      "pu0": 774.2650000000001,
+      "pu12m": 879.2425261235402,
+      "expReturn12mPct": 13.558345801959293,
+      "expTotalReturn12mPct": 13.558345801959293,
+      "expReturn12mRealPct": 7.613441891551376,
+      "expTotalReturn12mRealPct": 7.613441891551376,
+      "expReturn12mNominalPct": 13.558345801959293,
+      "expTotalReturn12mNominalPct": 13.558345801959293,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -155,19 +155,19 @@
         "maturityISO": "2029-01-01"
       },
       "family": "nominal",
-      "ttmYears": 2.0424366872005475
+      "ttmYears": 2.0396988364134154
     },
     "Tesouro Prefixado 2032|01-01-2032": {
-      "y0": 14.059999999999999,
-      "y12m": 14.00928,
-      "pu0": 517.73,
-      "pu12m": 591.5319167918005,
-      "expReturn12mPct": 14.254904446680804,
-      "expTotalReturn12mPct": 14.254904446680804,
-      "expReturn12mRealPct": 14.254904446680804,
-      "expTotalReturn12mRealPct": 14.254904446680804,
-      "expReturn12mNominalPct": 14.254904446680804,
-      "expTotalReturn12mNominalPct": 14.254904446680804,
+      "y0": 13.93,
+      "y12m": 13.885090000000002,
+      "pu0": 520.965,
+      "pu12m": 594.4281297552216,
+      "expReturn12mPct": 14.101356090182925,
+      "expTotalReturn12mPct": 14.101356090182925,
+      "expReturn12mRealPct": 8.128024995818993,
+      "expTotalReturn12mRealPct": 8.128024995818993,
+      "expReturn12mNominalPct": 14.101356090182925,
+      "expTotalReturn12mNominalPct": 14.101356090182925,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -178,21 +178,21 @@
         "maturityISO": "2032-01-01"
       },
       "family": "nominal",
-      "ttmYears": 5.040383299110198
+      "ttmYears": 5.037645448323066
     },
     "Tesouro Prefixado com Juros Semestrais 2037|01-01-2037": {
-      "y0": 14.17,
-      "y12m": 14.10828,
-      "pu0": 838.0699999999999,
-      "pu12m": 851.7203645224257,
-      "expReturn12mPct": 13.735617583756564,
-      "expTotalReturn12mPct": 14.902699862052726,
-      "expReturn12mRealPct": 13.735617583756564,
-      "expTotalReturn12mRealPct": 14.902699862052726,
-      "expReturn12mNominalPct": 13.735617583756564,
-      "expTotalReturn12mNominalPct": 14.902699862052726,
+      "y0": 14.059999999999999,
+      "y12m": 14.002089999999999,
+      "pu0": 843.21,
+      "pu12m": 856.5344601842173,
+      "expReturn12mPct": 13.611415125971993,
+      "expTotalReturn12mPct": 14.775860494431647,
+      "expReturn12mRealPct": 7.663732978265725,
+      "expTotalReturn12mRealPct": 8.767218354964967,
+      "expReturn12mNominalPct": 13.611415125971993,
+      "expTotalReturn12mNominalPct": 14.775860494431647,
       "cashflows12mCount": 2,
-      "cashflows12mTotal": 101.46372576176279,
+      "cashflows12mTotal": 101.44835329949117,
       "totalReturnAssumptions": {
         "couponRatePct": 10.0,
         "couponFrequency": 2,
@@ -201,19 +201,19 @@
         "maturityISO": "2037-01-01"
       },
       "family": "nominal",
-      "ttmYears": 10.042436687200547
+      "ttmYears": 10.039698836413416
     },
     "Tesouro IPCA+ 2032|15-08-2032": {
-      "y0": 7.54,
-      "y12m": 7.417702623529589,
-      "pu0": 3185.385,
-      "pu12m": 3631.534134653253,
-      "expReturn12mPct": 20.231889778238177,
-      "expTotalReturn12mPct": 20.231889778238177,
-      "expReturn12mRealPct": 14.00612907555141,
-      "expTotalReturn12mRealPct": 14.00612907555141,
-      "expReturn12mNominalPct": 20.231889778238177,
-      "expTotalReturn12mNominalPct": 20.231889778238177,
+      "y0": 7.52,
+      "y12m": 7.390693769051155,
+      "pu0": 3192.035,
+      "pu12m": 3641.859117612278,
+      "expReturn12mPct": 14.092079742618058,
+      "expTotalReturn12mPct": 14.092079742618058,
+      "expReturn12mRealPct": 8.119234275219922,
+      "expTotalReturn12mRealPct": 8.119234275219922,
+      "expReturn12mNominalPct": 14.092079742618058,
+      "expTotalReturn12mNominalPct": 14.092079742618058,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -224,21 +224,21 @@
         "maturityISO": "2032-08-15"
       },
       "family": "real",
-      "ttmYears": 5.661875427789186
+      "ttmYears": 5.6591375770020536
     },
     "Tesouro IPCA+ com Juros Semestrais 2037|15-05-2037": {
-      "y0": 7.34,
-      "y12m": 7.3773924177836125,
-      "pu0": 4387.025,
-      "pu12m": 4646.964602152329,
-      "expReturn12mPct": 18.920289216912735,
-      "expTotalReturn12mPct": 19.24331950355025,
-      "expReturn12mRealPct": 12.762444865265454,
-      "expTotalReturn12mRealPct": 13.068748231382688,
-      "expReturn12mNominalPct": 18.920289216912735,
-      "expTotalReturn12mNominalPct": 19.24331950355025,
+      "y0": 7.33,
+      "y12m": 7.364664390775964,
+      "pu0": 4394.700000000001,
+      "pu12m": 4658.706554089644,
+      "expReturn12mPct": 12.840104501304705,
+      "expTotalReturn12mPct": 13.148685680854255,
+      "expReturn12mRealPct": 6.9328013104803965,
+      "expTotalReturn12mRealPct": 7.225227926945865,
+      "expReturn12mNominalPct": 12.840104501304705,
+      "expTotalReturn12mNominalPct": 13.148685680854255,
       "cashflows12mCount": 2,
-      "cashflows12mTotal": 299.9520446980833,
+      "cashflows12mTotal": 300.2775184291948,
       "totalReturnAssumptions": {
         "couponRatePct": 6.0,
         "couponFrequency": 2,
@@ -247,19 +247,19 @@
         "maturityISO": "2037-05-15"
       },
       "family": "real",
-      "ttmYears": 10.40930869267625
+      "ttmYears": 10.406570841889117
     },
     "Tesouro IPCA+ 2040|15-08-2040": {
-      "y0": 7.109999999999999,
-      "y12m": 7.265419981882714,
-      "pu0": 1886.33,
-      "pu12m": 2091.8430527572937,
-      "expReturn12mPct": 16.95071965272865,
-      "expTotalReturn12mPct": 16.95071965272865,
-      "expReturn12mRealPct": 10.89486212684385,
-      "expTotalReturn12mRealPct": 10.89486212684385,
-      "expReturn12mNominalPct": 16.95071965272865,
-      "expTotalReturn12mNominalPct": 16.95071965272865,
+      "y0": 7.130000000000001,
+      "y12m": 7.263771992638199,
+      "pu0": 1883.49,
+      "pu12m": 2095.7784311521973,
+      "expReturn12mPct": 11.27101450775938,
+      "expTotalReturn12mPct": 11.27101450775938,
+      "expReturn12mRealPct": 5.445854898479285,
+      "expTotalReturn12mRealPct": 5.445854898479285,
+      "expReturn12mNominalPct": 11.27101450775938,
+      "expTotalReturn12mNominalPct": 11.27101450775938,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -270,21 +270,21 @@
         "maturityISO": "2040-08-15"
       },
       "family": "real",
-      "ttmYears": 13.661875427789186
+      "ttmYears": 13.659137577002053
     },
     "Tesouro IPCA+ com Juros Semestrais 2045|15-05-2045": {
-      "y0": 7.17,
-      "y12m": 7.2204314394133835,
-      "pu0": 4285.485000000001,
-      "pu12m": 4512.522496562212,
-      "expReturn12mPct": 18.439411222771085,
-      "expTotalReturn12mPct": 18.77053885409503,
-      "expReturn12mRealPct": 12.306467347397088,
-      "expTotalReturn12mRealPct": 12.620448767358372,
-      "expReturn12mNominalPct": 18.439411222771085,
-      "expTotalReturn12mNominalPct": 18.77053885409503,
+      "y0": 7.1899999999999995,
+      "y12m": 7.223086299467524,
+      "pu0": 4281.2,
+      "pu12m": 4519.113018736668,
+      "expReturn12mPct": 12.58104831396729,
+      "expTotalReturn12mPct": 12.898263239944585,
+      "expReturn12mRealPct": 6.687306998584552,
+      "expTotalReturn12mRealPct": 6.987915375386056,
+      "expReturn12mNominalPct": 12.58104831396729,
+      "expTotalReturn12mNominalPct": 12.898263239944585,
       "cashflows12mCount": 2,
-      "cashflows12mTotal": 300.3543156403881,
+      "cashflows12mTotal": 300.7068216808994,
       "totalReturnAssumptions": {
         "couponRatePct": 6.0,
         "couponFrequency": 2,
@@ -293,19 +293,19 @@
         "maturityISO": "2045-05-15"
       },
       "family": "real",
-      "ttmYears": 18.409308692676248
+      "ttmYears": 18.406570841889117
     },
     "Tesouro IPCA+ 2050|15-08-2050": {
-      "y0": 7.140000000000001,
-      "y12m": 7.177917265723735,
-      "pu0": 947.575,
-      "pu12m": 1062.0330404892109,
-      "expReturn12mPct": 18.199572888403125,
-      "expTotalReturn12mPct": 18.199572888403125,
-      "expReturn12mRealPct": 12.079048148084404,
-      "expTotalReturn12mRealPct": 12.079048148084404,
-      "expReturn12mNominalPct": 18.199572888403125,
-      "expTotalReturn12mNominalPct": 18.199572888403125,
+      "y0": 7.15,
+      "y12m": 7.181329437494938,
+      "pu0": 946.4649999999999,
+      "pu12m": 1063.0456843869674,
+      "expReturn12mPct": 12.317484998068352,
+      "expTotalReturn12mPct": 12.317484998068352,
+      "expReturn12mRealPct": 6.43754151124909,
+      "expTotalReturn12mRealPct": 6.43754151124909,
+      "expReturn12mNominalPct": 12.317484998068352,
+      "expTotalReturn12mNominalPct": 12.317484998068352,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -316,21 +316,21 @@
         "maturityISO": "2050-08-15"
       },
       "family": "real",
-      "ttmYears": 23.66050650239562
+      "ttmYears": 23.65776865160849
     },
     "Tesouro IPCA+ com Juros Semestrais 2060|15-08-2060": {
-      "y0": 7.18,
-      "y12m": 7.147881415438366,
-      "pu0": 4213.405,
-      "pu12m": 4466.8843170325445,
-      "expReturn12mPct": 19.23121083042132,
-      "expTotalReturn12mPct": 19.815482361650716,
-      "expReturn12mRealPct": 13.05726656080246,
-      "expTotalReturn12mRealPct": 13.611283766448734,
-      "expReturn12mNominalPct": 19.23121083042132,
-      "expTotalReturn12mNominalPct": 19.815482361650716,
+      "y0": 7.1899999999999995,
+      "y12m": 7.154168165230037,
+      "pu0": 4212.514999999999,
+      "pu12m": 4470.902545445959,
+      "expReturn12mPct": 13.18345623286936,
+      "expTotalReturn12mPct": 13.740778644361985,
+      "expReturn12mRealPct": 7.258178202439836,
+      "expTotalReturn12mRealPct": 7.7863241746312095,
+      "expReturn12mNominalPct": 13.18345623286936,
+      "expTotalReturn12mNominalPct": 13.740778644361985,
       "cashflows12mCount": 2,
-      "cashflows12mTotal": 296.67620510363406,
+      "cashflows12mTotal": 296.96752588209733,
       "totalReturnAssumptions": {
         "couponRatePct": 6.0,
         "couponFrequency": 2,
@@ -339,19 +339,19 @@
         "maturityISO": "2060-08-15"
       },
       "family": "real",
-      "ttmYears": 33.661875427789184
+      "ttmYears": 33.659137577002056
     },
     "Tesouro Renda+ Aposentadoria Extra 2030|15-12-2049": {
-      "y0": 7.24,
-      "y12m": 7.201621075170611,
-      "pu0": 2098.865,
-      "pu12m": 2387.7944454360863,
-      "expReturn12mPct": 19.978631894233565,
-      "expTotalReturn12mPct": 19.978631894233565,
-      "expReturn12mRealPct": 13.7659852080094,
-      "expTotalReturn12mRealPct": 13.7659852080094,
-      "expReturn12mNominalPct": 19.978631894233565,
-      "expTotalReturn12mNominalPct": 19.978631894233565,
+      "y0": 7.25,
+      "y12m": 7.204753459083616,
+      "pu0": 2098.9300000000003,
+      "pu12m": 2391.2089154615455,
+      "expReturn12mPct": 13.925138783167856,
+      "expTotalReturn12mPct": 13.925138783167856,
+      "expReturn12mRealPct": 7.9610328580344,
+      "expTotalReturn12mRealPct": 7.9610328580344,
+      "expReturn12mNominalPct": 13.925138783167856,
+      "expTotalReturn12mNominalPct": 13.925138783167856,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -362,19 +362,19 @@
         "maturityISO": "2049-12-15"
       },
       "family": "real",
-      "ttmYears": 22.99520876112252
+      "ttmYears": 22.99247091033539
     },
     "Tesouro Renda+ Aposentadoria Extra 2035|15-12-2054": {
-      "y0": 7.17,
-      "y12m": 7.1640979186099205,
-      "pu0": 1498.225,
-      "pu12m": 1698.4512855670848,
-      "expReturn12mPct": 19.55494080132274,
-      "expTotalReturn12mPct": 19.55494080132274,
-      "expReturn12mRealPct": 13.364233380639412,
-      "expTotalReturn12mRealPct": 13.364233380639412,
-      "expReturn12mNominalPct": 19.55494080132274,
-      "expTotalReturn12mNominalPct": 19.55494080132274,
+      "y0": 7.18,
+      "y12m": 7.169007645381195,
+      "pu0": 1497.565,
+      "pu12m": 1700.2205275246856,
+      "expReturn12mPct": 13.532335993742217,
+      "expTotalReturn12mPct": 13.532335993742217,
+      "expReturn12mRealPct": 7.588793725312137,
+      "expTotalReturn12mRealPct": 7.588793725312137,
+      "expReturn12mNominalPct": 13.532335993742217,
+      "expTotalReturn12mNominalPct": 13.532335993742217,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -385,19 +385,19 @@
         "maturityISO": "2054-12-15"
       },
       "family": "real",
-      "ttmYears": 27.994524298425734
+      "ttmYears": 27.991786447638603
     },
     "Tesouro Renda+ Aposentadoria Extra 2040|15-12-2059": {
-      "y0": 7.119999999999999,
-      "y12m": 7.137703316278514,
-      "pu0": 1072.26,
-      "pu12m": 1209.6954056228649,
-      "expReturn12mPct": 18.978201371731096,
-      "expTotalReturn12mPct": 18.978201371731096,
-      "expReturn12mRealPct": 12.817358254794996,
-      "expTotalReturn12mRealPct": 12.817358254794996,
-      "expReturn12mNominalPct": 18.978201371731096,
-      "expTotalReturn12mNominalPct": 18.978201371731096,
+      "y0": 7.140000000000001,
+      "y12m": 7.1458523198695225,
+      "pu0": 1069.225,
+      "pu12m": 1210.0924395396287,
+      "expReturn12mPct": 13.174723705452895,
+      "expTotalReturn12mPct": 13.174723705452895,
+      "expReturn12mRealPct": 7.249902832408139,
+      "expTotalReturn12mRealPct": 7.249902832408139,
+      "expReturn12mNominalPct": 13.174723705452895,
+      "expTotalReturn12mNominalPct": 13.174723705452895,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -408,19 +408,19 @@
         "maturityISO": "2059-12-15"
       },
       "family": "real",
-      "ttmYears": 32.993839835728956
+      "ttmYears": 32.99110198494182
     },
     "Tesouro Renda+ Aposentadoria Extra 2045|15-12-2064": {
-      "y0": 7.130000000000001,
-      "y12m": 7.12761752450637,
-      "pu0": 760.135,
-      "pu12m": 861.1391698504485,
-      "expReturn12mPct": 19.474187976716184,
-      "expTotalReturn12mPct": 19.474187976716184,
-      "expReturn12mRealPct": 13.287662040354476,
-      "expTotalReturn12mRealPct": 13.287662040354476,
-      "expReturn12mNominalPct": 19.474187976716184,
-      "expTotalReturn12mNominalPct": 19.474187976716184,
+      "y0": 7.15,
+      "y12m": 7.136680387244624,
+      "pu0": 757.275,
+      "pu12m": 860.9289978456001,
+      "expReturn12mPct": 13.687761757036764,
+      "expTotalReturn12mPct": 13.687761757036764,
+      "expReturn12mRealPct": 7.736082779486253,
+      "expTotalReturn12mRealPct": 7.736082779486253,
+      "expReturn12mNominalPct": 13.687761757036764,
+      "expTotalReturn12mNominalPct": 13.687761757036764,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -431,19 +431,19 @@
         "maturityISO": "2064-12-15"
       },
       "family": "real",
-      "ttmYears": 37.9958932238193
+      "ttmYears": 37.99315537303217
     },
     "Tesouro Renda+ Aposentadoria Extra 2050|15-12-2069": {
-      "y0": 7.140000000000001,
-      "y12m": 7.120348156312544,
-      "pu0": 538.29,
-      "pu12m": 613.071409083163,
-      "expReturn12mPct": 20.111951858995212,
-      "expTotalReturn12mPct": 20.111951858995212,
-      "expReturn12mRealPct": 13.892401694841627,
-      "expTotalReturn12mRealPct": 13.892401694841627,
-      "expReturn12mNominalPct": 20.111951858995212,
-      "expTotalReturn12mNominalPct": 20.111951858995212,
+      "y0": 7.15,
+      "y12m": 7.128112081597589,
+      "pu0": 537.31,
+      "pu12m": 612.8106286690979,
+      "expReturn12mPct": 14.05159566527665,
+      "expTotalReturn12mPct": 14.05159566527665,
+      "expReturn12mRealPct": 8.0808695837149,
+      "expTotalReturn12mRealPct": 8.0808695837149,
+      "expReturn12mNominalPct": 14.05159566527665,
+      "expTotalReturn12mNominalPct": 14.05159566527665,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -454,19 +454,19 @@
         "maturityISO": "2069-12-15"
       },
       "family": "real",
-      "ttmYears": 42.99520876112252
+      "ttmYears": 42.992470910335385
     },
     "Tesouro Renda+ Aposentadoria Extra 2055|15-12-2074": {
-      "y0": 7.15,
-      "y12m": 7.115009862428073,
-      "pu0": 380.83000000000004,
-      "pu12m": 436.50964837357463,
-      "expReturn12mPct": 20.879921162095183,
-      "expTotalReturn12mPct": 20.879921162095183,
-      "expReturn12mRealPct": 14.620604567280559,
-      "expTotalReturn12mRealPct": 14.620604567280559,
-      "expReturn12mNominalPct": 20.879921162095183,
-      "expTotalReturn12mNominalPct": 20.879921162095183,
+      "y0": 7.16,
+      "y12m": 7.123328900727906,
+      "pu0": 379.96,
+      "pu12m": 436.0856612622939,
+      "expReturn12mPct": 14.771465749629954,
+      "expTotalReturn12mPct": 14.771465749629954,
+      "expReturn12mRealPct": 8.763053679872135,
+      "expTotalReturn12mRealPct": 8.763053679872135,
+      "expReturn12mNominalPct": 14.771465749629954,
+      "expTotalReturn12mNominalPct": 14.771465749629954,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -477,19 +477,19 @@
         "maturityISO": "2074-12-15"
       },
       "family": "real",
-      "ttmYears": 47.99452429842574
+      "ttmYears": 47.9917864476386
     },
     "Tesouro Renda+ Aposentadoria Extra 2060|15-12-2079": {
-      "y0": 7.16,
-      "y12m": 7.111056123682373,
-      "pu0": 269.16499999999996,
-      "pu12m": 310.7947955871998,
-      "expReturn12mPct": 21.771771433663822,
-      "expTotalReturn12mPct": 21.771771433663822,
-      "expReturn12mRealPct": 15.466273693533662,
-      "expTotalReturn12mRealPct": 15.466273693533662,
-      "expReturn12mNominalPct": 21.771771433663822,
-      "expTotalReturn12mNominalPct": 21.771771433663822,
+      "y0": 7.17,
+      "y12m": 7.11982560498021,
+      "pu0": 268.42499999999995,
+      "pu12m": 310.31872318760884,
+      "expReturn12mPct": 15.60723598308984,
+      "expTotalReturn12mPct": 15.60723598308984,
+      "expReturn12mRealPct": 9.555070425254941,
+      "expTotalReturn12mRealPct": 9.555070425254941,
+      "expReturn12mNominalPct": 15.60723598308984,
+      "expTotalReturn12mNominalPct": 15.60723598308984,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -500,19 +500,19 @@
         "maturityISO": "2079-12-15"
       },
       "family": "real",
-      "ttmYears": 52.993839835728956
+      "ttmYears": 52.99110198494182
     },
     "Tesouro Renda+ Aposentadoria Extra 2065|15-12-2084": {
-      "y0": 7.16,
-      "y12m": 7.106126406578644,
-      "pu0": 190.89499999999998,
-      "pu12m": 221.44130652793973,
-      "expReturn12mPct": 22.3363602169381,
-      "expTotalReturn12mPct": 22.3363602169381,
-      "expReturn12mRealPct": 16.001627349034674,
-      "expTotalReturn12mRealPct": 16.001627349034674,
-      "expReturn12mNominalPct": 22.3363602169381,
-      "expTotalReturn12mNominalPct": 22.3363602169381,
+      "y0": 7.17,
+      "y12m": 7.1152689011282515,
+      "pu0": 190.28,
+      "pu12m": 220.97414657742698,
+      "expReturn12mPct": 16.13104192633328,
+      "expTotalReturn12mPct": 16.13104192633328,
+      "expReturn12mRealPct": 10.051454553058136,
+      "expTotalReturn12mRealPct": 10.051454553058136,
+      "expReturn12mNominalPct": 16.13104192633328,
+      "expTotalReturn12mNominalPct": 16.13104192633328,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -523,21 +523,21 @@
         "maturityISO": "2084-12-15"
       },
       "family": "real",
-      "ttmYears": 57.9958932238193
+      "ttmYears": 57.99315537303217
     },
     "Tesouro Educa+ 2027|15-12-2031": {
-      "y0": 7.1,
-      "y12m": 7.197948492825308,
-      "pu0": 4055.2799999999997,
-      "pu12m": 3530.975824299535,
-      "expReturn12mPct": 17.66248391088956,
-      "expTotalReturn12mPct": 19.25737305765516,
-      "expReturn12mRealPct": 11.56977032330424,
-      "expTotalReturn12mRealPct": 13.082074074519712,
-      "expReturn12mNominalPct": 17.66248391088956,
-      "expTotalReturn12mNominalPct": 19.25737305765516,
+      "y0": 7.08,
+      "y12m": 7.169574345775731,
+      "pu0": 4061.2250000000004,
+      "pu12m": 3538.6728884533227,
+      "expReturn12mPct": 11.620293659683977,
+      "expTotalReturn12mPct": 13.140879121893123,
+      "expReturn12mRealPct": 5.7768489038438675,
+      "expTotalReturn12mRealPct": 7.217830049905616,
+      "expReturn12mNominalPct": 11.620293659683977,
+      "expTotalReturn12mNominalPct": 13.140879121893123,
       "cashflows12mCount": 12,
-      "cashflows12mTotal": 993.4907576673571,
+      "cashflows12mTotal": 994.4783827271782,
       "totalReturnAssumptions": {
         "couponRatePct": 0.0,
         "couponFrequency": 12,
@@ -546,19 +546,19 @@
         "maturityISO": "2031-12-15"
       },
       "family": "real",
-      "ttmYears": 4.993839835728953
+      "ttmYears": 4.991101984941821
     },
     "Tesouro Educa+ 2028|15-12-2032": {
-      "y0": 7.300000000000001,
-      "y12m": 7.403958576254323,
-      "pu0": 3764.26,
-      "pu12m": 4258.640636851191,
-      "expReturn12mPct": 19.311650719902374,
-      "expTotalReturn12mPct": 19.311650719902374,
-      "expReturn12mRealPct": 13.133541170142093,
-      "expTotalReturn12mRealPct": 13.133541170142093,
-      "expReturn12mNominalPct": 19.311650719902374,
-      "expTotalReturn12mNominalPct": 19.311650719902374,
+      "y0": 7.29,
+      "y12m": 7.379803672722543,
+      "pu0": 3769.325,
+      "pu12m": 4268.107143706648,
+      "expReturn12mPct": 13.232664832739216,
+      "expTotalReturn12mPct": 13.232664832739216,
+      "expReturn12mRealPct": 7.304810678153184,
+      "expTotalReturn12mRealPct": 7.304810678153184,
+      "expReturn12mNominalPct": 13.232664832739216,
+      "expTotalReturn12mNominalPct": 13.232664832739216,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -569,19 +569,19 @@
         "maturityISO": "2032-12-15"
       },
       "family": "real",
-      "ttmYears": 5.9958932238193015
+      "ttmYears": 5.993155373032169
     },
     "Tesouro Educa+ 2029|15-12-2033": {
-      "y0": 7.41,
-      "y12m": 7.462236155529244,
-      "pu0": 3494.04,
-      "pu12m": 3960.054309594114,
-      "expReturn12mPct": 19.526648675651657,
-      "expTotalReturn12mPct": 19.526648675651657,
-      "expReturn12mRealPct": 13.337406257344341,
-      "expTotalReturn12mRealPct": 13.337406257344341,
-      "expReturn12mNominalPct": 19.526648675651657,
-      "expTotalReturn12mNominalPct": 19.526648675651657,
+      "y0": 7.390000000000001,
+      "y12m": 7.438921373820294,
+      "pu0": 3500.495,
+      "pu12m": 3969.5584594608954,
+      "expReturn12mPct": 13.399917996194688,
+      "expTotalReturn12mPct": 13.399917996194688,
+      "expReturn12mRealPct": 7.4633079551220005,
+      "expTotalReturn12mRealPct": 7.4633079551220005,
+      "expReturn12mNominalPct": 13.399917996194688,
+      "expTotalReturn12mNominalPct": 13.399917996194688,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -592,19 +592,19 @@
         "maturityISO": "2033-12-15"
       },
       "family": "real",
-      "ttmYears": 6.995208761122519
+      "ttmYears": 6.992470910335387
     },
     "Tesouro Educa+ 2030|15-12-2034": {
-      "y0": 7.46,
-      "y12m": 7.462317879869814,
-      "pu0": 3245.73,
-      "pu12m": 3686.550515111446,
-      "expReturn12mPct": 19.784127213020387,
-      "expTotalReturn12mPct": 19.784127213020387,
-      "expReturn12mRealPct": 13.581552227432535,
-      "expTotalReturn12mRealPct": 13.581552227432535,
-      "expReturn12mNominalPct": 19.784127213020387,
-      "expTotalReturn12mNominalPct": 19.784127213020387,
+      "y0": 7.4399999999999995,
+      "y12m": 7.441856367329681,
+      "pu0": 3252.33,
+      "pu12m": 3695.742935517902,
+      "expReturn12mPct": 13.63370062441087,
+      "expTotalReturn12mPct": 13.63370062441087,
+      "expReturn12mRealPct": 7.684851806427062,
+      "expTotalReturn12mRealPct": 7.684851806427062,
+      "expReturn12mNominalPct": 13.63370062441087,
+      "expTotalReturn12mNominalPct": 13.63370062441087,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -615,19 +615,19 @@
         "maturityISO": "2034-12-15"
       },
       "family": "real",
-      "ttmYears": 7.994524298425736
+      "ttmYears": 7.991786447638604
     },
     "Tesouro Educa+ 2031|15-12-2035": {
-      "y0": 7.48,
-      "y12m": 7.442251219771807,
-      "pu0": 3017.755,
-      "pu12m": 3435.569817165006,
-      "expReturn12mPct": 20.062193561457754,
-      "expTotalReturn12mPct": 20.062193561457754,
-      "expReturn12mRealPct": 13.845219945456332,
-      "expTotalReturn12mRealPct": 13.845219945456332,
-      "expReturn12mNominalPct": 20.062193561457754,
-      "expTotalReturn12mNominalPct": 20.062193561457754,
+      "y0": 7.470000000000001,
+      "y12m": 7.426393304370781,
+      "pu0": 3022.675,
+      "pu12m": 3444.098907269942,
+      "expReturn12mPct": 13.942084652499599,
+      "expTotalReturn12mPct": 13.942084652499599,
+      "expReturn12mRealPct": 7.977091592526819,
+      "expTotalReturn12mRealPct": 7.977091592526819,
+      "expReturn12mNominalPct": 13.942084652499599,
+      "expTotalReturn12mNominalPct": 13.942084652499599,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -638,19 +638,19 @@
         "maturityISO": "2035-12-15"
       },
       "family": "real",
-      "ttmYears": 8.993839835728952
+      "ttmYears": 8.991101984941821
     },
     "Tesouro Educa+ 2032|15-12-2036": {
-      "y0": 7.470000000000001,
-      "y12m": 7.413859528920116,
-      "pu0": 2810.715,
-      "pu12m": 3204.4848906671364,
-      "expReturn12mPct": 20.23554882161931,
-      "expTotalReturn12mPct": 20.23554882161931,
-      "expReturn12mRealPct": 14.009598648996292,
-      "expTotalReturn12mRealPct": 14.009598648996292,
-      "expReturn12mNominalPct": 20.23554882161931,
-      "expTotalReturn12mNominalPct": 20.23554882161931,
+      "y0": 7.46,
+      "y12m": 7.400284784746845,
+      "pu0": 2815.55,
+      "pu12m": 3212.449080763898,
+      "expReturn12mPct": 14.096680249468063,
+      "expTotalReturn12mPct": 14.096680249468063,
+      "expReturn12mRealPct": 8.123593940492245,
+      "expTotalReturn12mRealPct": 8.123593940492245,
+      "expReturn12mNominalPct": 14.096680249468063,
+      "expTotalReturn12mNominalPct": 14.096680249468063,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -661,19 +661,19 @@
         "maturityISO": "2036-12-15"
       },
       "family": "real",
-      "ttmYears": 9.995893223819301
+      "ttmYears": 9.99315537303217
     },
     "Tesouro Educa+ 2033|15-12-2037": {
-      "y0": 7.43,
-      "y12m": 7.3813142634871385,
-      "pu0": 2624.645,
-      "pu12m": 2991.1927678307807,
-      "expReturn12mPct": 20.189161341410045,
-      "expTotalReturn12mPct": 20.189161341410045,
-      "expReturn12mRealPct": 13.96561317171583,
-      "expTotalReturn12mRealPct": 13.96561317171583,
-      "expReturn12mNominalPct": 20.189161341410045,
-      "expTotalReturn12mNominalPct": 20.189161341410045,
+      "y0": 7.42,
+      "y12m": 7.3696972316676215,
+      "pu0": 2629.4049999999997,
+      "pu12m": 2998.5828493523577,
+      "expReturn12mPct": 14.040357014319138,
+      "expTotalReturn12mPct": 14.040357014319138,
+      "expReturn12mRealPct": 8.070219288457302,
+      "expTotalReturn12mRealPct": 8.070219288457302,
+      "expReturn12mNominalPct": 14.040357014319138,
+      "expTotalReturn12mNominalPct": 14.040357014319138,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -684,19 +684,19 @@
         "maturityISO": "2037-12-15"
       },
       "family": "real",
-      "ttmYears": 10.99520876112252
+      "ttmYears": 10.992470910335387
     },
     "Tesouro Educa+ 2034|15-12-2038": {
-      "y0": 7.380000000000001,
-      "y12m": 7.349585414976117,
-      "pu0": 2455.27,
-      "pu12m": 2793.8721908748744,
-      "expReturn12mPct": 20.00483683449723,
-      "expTotalReturn12mPct": 20.00483683449723,
-      "expReturn12mRealPct": 13.79083322302128,
-      "expTotalReturn12mRealPct": 13.79083322302128,
-      "expReturn12mNominalPct": 20.00483683449723,
-      "expTotalReturn12mNominalPct": 20.00483683449723,
+      "y0": 7.369999999999999,
+      "y12m": 7.33964537062794,
+      "pu0": 2459.945,
+      "pu12m": 2800.6827403207753,
+      "expReturn12mPct": 13.851437341923312,
+      "expTotalReturn12mPct": 13.851437341923312,
+      "expReturn12mRealPct": 7.891189768046769,
+      "expTotalReturn12mRealPct": 7.891189768046769,
+      "expReturn12mNominalPct": 13.851437341923312,
+      "expTotalReturn12mNominalPct": 13.851437341923312,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -707,19 +707,19 @@
         "maturityISO": "2038-12-15"
       },
       "family": "real",
-      "ttmYears": 11.994524298425736
+      "ttmYears": 11.991786447638603
     },
     "Tesouro Educa+ 2035|15-12-2039": {
       "y0": 7.3100000000000005,
-      "y12m": 7.316663299848271,
-      "pu0": 2303.335,
-      "pu12m": 2610.9093110713748,
-      "expReturn12mPct": 19.543551313190278,
-      "expTotalReturn12mPct": 19.543551313190278,
-      "expReturn12mRealPct": 13.353433654738666,
-      "expTotalReturn12mRealPct": 13.353433654738666,
-      "expReturn12mNominalPct": 19.543551313190278,
-      "expTotalReturn12mNominalPct": 19.543551313190278,
+      "y12m": 7.3101637512735955,
+      "pu0": 2305.71,
+      "pu12m": 2616.854310465665,
+      "expReturn12mPct": 13.49451190590598,
+      "expTotalReturn12mPct": 13.49451190590598,
+      "expReturn12mRealPct": 7.5529497699452275,
+      "expTotalReturn12mRealPct": 7.5529497699452275,
+      "expReturn12mNominalPct": 13.49451190590598,
+      "expTotalReturn12mNominalPct": 13.49451190590598,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -730,19 +730,19 @@
         "maturityISO": "2039-12-15"
       },
       "family": "real",
-      "ttmYears": 12.993839835728952
+      "ttmYears": 12.991101984941821
     },
     "Tesouro Educa+ 2036|15-12-2040": {
       "y0": 7.25,
-      "y12m": 7.288177745698308,
-      "pu0": 2160.8450000000003,
-      "pu12m": 2439.819371130304,
-      "expReturn12mPct": 19.07635518366,
-      "expTotalReturn12mPct": 19.07635518366,
-      "expReturn12mRealPct": 12.910429537070156,
-      "expTotalReturn12mRealPct": 12.910429537070156,
-      "expReturn12mNominalPct": 19.07635518366,
-      "expTotalReturn12mNominalPct": 19.07635518366,
+      "y12m": 7.282926164943682,
+      "pu0": 2163.065,
+      "pu12m": 2445.2109700257447,
+      "expReturn12mPct": 13.043804510069945,
+      "expTotalReturn12mPct": 13.043804510069945,
+      "expReturn12mRealPct": 7.125837400445945,
+      "expTotalReturn12mRealPct": 7.125837400445945,
+      "expReturn12mNominalPct": 13.043804510069945,
+      "expTotalReturn12mNominalPct": 13.043804510069945,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -753,19 +753,19 @@
         "maturityISO": "2040-12-15"
       },
       "family": "real",
-      "ttmYears": 13.995893223819301
+      "ttmYears": 13.99315537303217
     },
     "Tesouro Educa+ 2037|15-12-2041": {
-      "y0": 7.1899999999999995,
-      "y12m": 7.261838094195895,
-      "pu0": 2029.3600000000001,
-      "pu12m": 2280.4189379870245,
-      "expReturn12mPct": 18.507821962173175,
-      "expTotalReturn12mPct": 18.507821962173175,
-      "expReturn12mRealPct": 12.371335691401452,
-      "expTotalReturn12mRealPct": 12.371335691401452,
-      "expReturn12mNominalPct": 18.507821962173175,
-      "expTotalReturn12mNominalPct": 18.507821962173175,
+      "y0": 7.199999999999999,
+      "y12m": 7.2596696694365646,
+      "pu0": 2029.115,
+      "pu12m": 2284.973266984713,
+      "expReturn12mPct": 12.609352697344068,
+      "expTotalReturn12mPct": 12.609352697344068,
+      "expReturn12mRealPct": 6.714129616458053,
+      "expTotalReturn12mRealPct": 6.714129616458053,
+      "expReturn12mNominalPct": 12.609352697344068,
+      "expTotalReturn12mNominalPct": 12.609352697344068,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -776,19 +776,19 @@
         "maturityISO": "2041-12-15"
       },
       "family": "real",
-      "ttmYears": 14.99520876112252
+      "ttmYears": 14.992470910335387
     },
     "Tesouro Educa+ 2038|15-12-2042": {
-      "y0": 7.15,
-      "y12m": 7.2412515401278155,
-      "pu0": 1903.3,
-      "pu12m": 2131.2856635782246,
-      "expReturn12mPct": 18.09347146432867,
-      "expTotalReturn12mPct": 18.09347146432867,
-      "expReturn12mRealPct": 11.978440791164013,
-      "expTotalReturn12mRealPct": 11.978440791164013,
-      "expReturn12mNominalPct": 18.09347146432867,
-      "expTotalReturn12mNominalPct": 18.09347146432867,
+      "y0": 7.17,
+      "y12m": 7.242033150613244,
+      "pu0": 1900.5300000000002,
+      "pu12m": 2135.0154122992335,
+      "expReturn12mPct": 12.337895865849703,
+      "expTotalReturn12mPct": 12.337895865849703,
+      "expReturn12mRealPct": 6.456883847723205,
+      "expTotalReturn12mRealPct": 6.456883847723205,
+      "expReturn12mNominalPct": 12.337895865849703,
+      "expTotalReturn12mNominalPct": 12.337895865849703,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -799,19 +799,19 @@
         "maturityISO": "2042-12-15"
       },
       "family": "real",
-      "ttmYears": 15.994524298425736
+      "ttmYears": 15.991786447638603
     },
     "Tesouro Educa+ 2039|15-12-2043": {
-      "y0": 7.119999999999999,
-      "y12m": 7.22412920946632,
-      "pu0": 1783.87,
-      "pu12m": 1991.726403339955,
-      "expReturn12mPct": 17.749196438078265,
-      "expTotalReturn12mPct": 17.749196438078265,
-      "expReturn12mRealPct": 11.651992765165353,
-      "expTotalReturn12mRealPct": 11.651992765165353,
-      "expReturn12mNominalPct": 17.749196438078265,
-      "expTotalReturn12mNominalPct": 17.749196438078265,
+      "y0": 7.15,
+      "y12m": 7.227750209145763,
+      "pu0": 1778.56,
+      "pu12m": 1994.6516151066107,
+      "expReturn12mPct": 12.14980743447569,
+      "expTotalReturn12mPct": 12.14980743447569,
+      "expReturn12mRealPct": 6.278642051955585,
+      "expTotalReturn12mRealPct": 6.278642051955585,
+      "expReturn12mNominalPct": 12.14980743447569,
+      "expTotalReturn12mNominalPct": 12.14980743447569,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -822,19 +822,19 @@
         "maturityISO": "2043-12-15"
       },
       "family": "real",
-      "ttmYears": 16.993839835728952
+      "ttmYears": 16.99110198494182
     },
     "Tesouro Educa+ 2040|15-12-2044": {
-      "y0": 7.109999999999999,
-      "y12m": 7.212210062747665,
-      "pu0": 1668.2150000000001,
-      "pu12m": 1860.9929041618038,
-      "expReturn12mPct": 17.64789704355707,
-      "expTotalReturn12mPct": 17.64789704355707,
-      "expReturn12mRealPct": 11.555938782579211,
-      "expTotalReturn12mRealPct": 11.555938782579211,
-      "expReturn12mNominalPct": 17.64789704355707,
-      "expTotalReturn12mNominalPct": 17.64789704355707,
+      "y0": 7.140000000000001,
+      "y12m": 7.21657970411923,
+      "pu0": 1662.79,
+      "pu12m": 1863.5008825014115,
+      "expReturn12mPct": 12.070729466824526,
+      "expTotalReturn12mPct": 12.070729466824526,
+      "expReturn12mRealPct": 6.203703902613644,
+      "expTotalReturn12mRealPct": 6.203703902613644,
+      "expReturn12mNominalPct": 12.070729466824526,
+      "expTotalReturn12mNominalPct": 12.070729466824526,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -845,19 +845,19 @@
         "maturityISO": "2044-12-15"
       },
       "family": "real",
-      "ttmYears": 17.9958932238193
+      "ttmYears": 17.99315537303217
     },
     "Tesouro Educa+ 2041|15-12-2045": {
-      "y0": 7.109999999999999,
-      "y12m": 7.203357511227568,
-      "pu0": 1558.095,
-      "pu12m": 1738.7353208857708,
-      "expReturn12mPct": 17.687683871909066,
-      "expTotalReturn12mPct": 17.687683871909066,
-      "expReturn12mRealPct": 11.593665398179876,
-      "expTotalReturn12mRealPct": 11.593665398179876,
-      "expReturn12mNominalPct": 17.687683871909066,
-      "expTotalReturn12mNominalPct": 17.687683871909066,
+      "y0": 7.140000000000001,
+      "y12m": 7.208395393668633,
+      "pu0": 1552.595,
+      "pu12m": 1740.858133652549,
+      "expReturn12mPct": 12.125707840908229,
+      "expTotalReturn12mPct": 12.125707840908229,
+      "expReturn12mRealPct": 6.255804098534679,
+      "expTotalReturn12mRealPct": 6.255804098534679,
+      "expReturn12mNominalPct": 12.125707840908229,
+      "expTotalReturn12mNominalPct": 12.125707840908229,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -868,19 +868,19 @@
         "maturityISO": "2045-12-15"
       },
       "family": "real",
-      "ttmYears": 18.99520876112252
+      "ttmYears": 18.99247091033539
     },
     "Tesouro Educa+ 2042|15-12-2046": {
-      "y0": 7.109999999999999,
-      "y12m": 7.195388718653911,
-      "pu0": 1455.345,
-      "pu12m": 1624.6741904329053,
-      "expReturn12mPct": 17.7312611991147,
-      "expTotalReturn12mPct": 17.7312611991147,
-      "expReturn12mRealPct": 11.634986235765776,
-      "expTotalReturn12mRealPct": 11.634986235765776,
-      "expReturn12mNominalPct": 17.7312611991147,
-      "expTotalReturn12mNominalPct": 17.7312611991147,
+      "y0": 7.140000000000001,
+      "y12m": 7.201028231187878,
+      "pu0": 1449.8,
+      "pu12m": 1626.4442130741436,
+      "expReturn12mPct": 12.184040079607094,
+      "expTotalReturn12mPct": 12.184040079607094,
+      "expReturn12mRealPct": 6.311082580580996,
+      "expTotalReturn12mRealPct": 6.311082580580996,
+      "expReturn12mNominalPct": 12.184040079607094,
+      "expTotalReturn12mNominalPct": 12.184040079607094,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -891,19 +891,19 @@
         "maturityISO": "2046-12-15"
       },
       "family": "real",
-      "ttmYears": 19.994524298425734
+      "ttmYears": 19.991786447638603
     },
     "Tesouro Educa+ 2043|15-12-2047": {
-      "y0": 7.109999999999999,
-      "y12m": 7.188178094753086,
-      "pu0": 1359.47,
-      "pu12m": 1518.2475735741878,
-      "expReturn12mPct": 17.778071992725142,
-      "expTotalReturn12mPct": 17.778071992725142,
-      "expReturn12mRealPct": 11.679373106739233,
-      "expTotalReturn12mRealPct": 11.679373106739233,
-      "expReturn12mNominalPct": 17.778071992725142,
-      "expTotalReturn12mNominalPct": 17.778071992725142,
+      "y0": 7.140000000000001,
+      "y12m": 7.194362085253678,
+      "pu0": 1353.925,
+      "pu12m": 1519.71635629285,
+      "expReturn12mPct": 12.245239307409928,
+      "expTotalReturn12mPct": 12.245239307409928,
+      "expReturn12mRealPct": 6.369077961708269,
+      "expTotalReturn12mRealPct": 6.369077961708269,
+      "expReturn12mNominalPct": 12.245239307409928,
+      "expTotalReturn12mNominalPct": 12.245239307409928,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -914,19 +914,19 @@
         "maturityISO": "2047-12-15"
       },
       "family": "real",
-      "ttmYears": 20.993839835728952
+      "ttmYears": 20.99110198494182
     },
     "Tesouro Educa+ 2044|15-12-2048": {
-      "y0": 7.119999999999999,
-      "y12m": 7.183605402553365,
-      "pu0": 1267.6399999999999,
-      "pu12m": 1418.5065842219365,
-      "expReturn12mPct": 18.01219670251115,
-      "expTotalReturn12mPct": 18.01219670251115,
-      "expReturn12mRealPct": 11.901374540243026,
-      "expTotalReturn12mRealPct": 11.901374540243026,
-      "expReturn12mNominalPct": 18.01219670251115,
-      "expTotalReturn12mNominalPct": 18.01219670251115,
+      "y0": 7.15,
+      "y12m": 7.190285775569257,
+      "pu0": 1262.115,
+      "pu12m": 1419.6868102048822,
+      "expReturn12mPct": 12.484742690236805,
+      "expTotalReturn12mPct": 12.484742690236805,
+      "expReturn12mRealPct": 6.596043079847802,
+      "expTotalReturn12mRealPct": 6.596043079847802,
+      "expReturn12mNominalPct": 12.484742690236805,
+      "expTotalReturn12mNominalPct": 12.484742690236805,
       "cashflows12mCount": 0,
       "cashflows12mTotal": null,
       "totalReturnAssumptions": {
@@ -937,7 +937,7 @@
         "maturityISO": "2048-12-15"
       },
       "family": "real",
-      "ttmYears": 21.9958932238193
+      "ttmYears": 21.99315537303217
     }
   },
   "selection": {
@@ -969,12 +969,12 @@
   },
   "diagnostics": {
     "fitRmse": {
-      "nominal": 0.03591627255954599,
-      "real": 0.0793615870423741
+      "nominal": 0.02657553261479666,
+      "real": 0.07131334960128806
     },
     "fitWeightedRmse": {
-      "nominal": 0.035916272559546165,
-      "real": 0.07936158704237416
+      "nominal": 0.026575532614796536,
+      "real": 0.07131334960128806
     },
     "fitMode": {
       "nominal": "ns2_sparse_fallback",
@@ -997,13 +997,13 @@
       "stableBlend": 0.2,
       "selectedTau": {
         "nominal": 1.8000000000000003,
-        "real": 1.1163025210084034
+        "real": 1.1114285714285714
       }
     },
     "var": {
       "order": 1,
       "windowDaysUsed": {
-        "nominal": 468,
+        "nominal": 469,
         "real": 520
       },
       "residualStd": {
@@ -1028,21 +1028,21 @@
           "var_k_ar": 1,
           "scaler": {
             "x_mu": [
-              0.05335592307692278,
-              0.053352181623931315,
-              5.374866880341881,
-              14.508547008547009,
-              4.6195085470085,
-              5.460900000000028,
+              0.053350447761193735,
+              0.053346714285713984,
+              5.375508742004266,
+              14.498933901918976,
+              4.619509594882682,
+              5.528200000000027,
               13.748300000000128
             ],
             "x_sd": [
-              0.0019153791624540559,
-              0.001922090046963634,
-              0.25272426486718846,
-              0.4993923914225257,
-              0.1259000669182728,
-              2.842170943040401e-14,
+              0.0019169990106307783,
+              0.0019236793535447566,
+              0.25283627363742905,
+              0.5021265374354631,
+              0.12576577551835608,
+              2.6645352591003757e-14,
               1.2789769243681803e-13
             ]
           },
@@ -1052,7 +1052,7 @@
           "engine": "olsvar",
           "use_varx": true,
           "family": "real",
-          "tau": 1.1163025210084034,
+          "tau": 1.1114285714285714,
           "steps": 252,
           "time_scale": "trading_days",
           "method": "VARX_OLS+VAR(1)",
@@ -1060,21 +1060,21 @@
           "var_k_ar": 1,
           "scaler": {
             "x_mu": [
+              0.052526759615384236,
               0.05250977692307653,
-              0.05249279423076885,
-              5.439801346153849,
-              14.557692307692308,
+              5.43953884615385,
+              14.548076923076923,
               4.619557692307638,
-              5.460900000000029,
+              5.5282000000000435,
               13.748300000000135
             ],
             "x_sd": [
+              0.0031556825590304603,
               0.003188585234299132,
-              0.003221062302367952,
-              0.3113072910790189,
-              0.4961762070095323,
+              0.3110504420981231,
+              0.4996115354858536,
               0.11943938170623149,
-              2.930988785010413e-14,
+              4.3520742565306136e-14,
               1.3500311979441904e-13
             ]
           },
@@ -1121,7 +1121,7 @@
       "minLagDays": 1,
       "alpha": 0.1,
       "alphaCap": 0.1,
-      "termTableDates": 8451,
+      "termTableDates": 8452,
       "nominalBondsTotal": 3,
       "nominalHits": 3,
       "hitRatePct": 100.0,
@@ -1129,24 +1129,24 @@
       "samples": [
         {
           "key": "Tesouro Prefixado 2029|01-01-2029",
-          "targetDays": 381,
+          "targetDays": 380,
           "lagDays": 1,
-          "sourceDate": "2026-12-16",
-          "yCurveFromIpea": 13.5528
+          "sourceDate": "2026-12-17",
+          "yCurveFromIpea": 13.4809
         },
         {
           "key": "Tesouro Prefixado 2032|01-01-2032",
-          "targetDays": 1476,
+          "targetDays": 1475,
           "lagDays": 1,
-          "sourceDate": "2026-12-16",
-          "yCurveFromIpea": 13.5528
+          "sourceDate": "2026-12-17",
+          "yCurveFromIpea": 13.4809
         },
         {
           "key": "Tesouro Prefixado com Juros Semestrais 2037|01-01-2037",
-          "targetDays": 3303,
+          "targetDays": 3302,
           "lagDays": 1,
-          "sourceDate": "2026-12-16",
-          "yCurveFromIpea": 13.5528
+          "sourceDate": "2026-12-17",
+          "yCurveFromIpea": 13.4809
         }
       ]
     },
@@ -1163,217 +1163,217 @@
       "name": "Tesouro Selic 2031",
       "maturityISO": "2031-03-01",
       "family": "selic",
-      "ttmYears": 4.202600958247776
+      "ttmYears": 4.199863107460644
     },
     "Tesouro Prefixado 2029|01-01-2029": {
       "name": "Tesouro Prefixado 2029",
       "maturityISO": "2029-01-01",
       "family": "nominal",
-      "ttmYears": 2.0424366872005475
+      "ttmYears": 2.0396988364134154
     },
     "Tesouro Prefixado 2032|01-01-2032": {
       "name": "Tesouro Prefixado 2032",
       "maturityISO": "2032-01-01",
       "family": "nominal",
-      "ttmYears": 5.040383299110198
+      "ttmYears": 5.037645448323066
     },
     "Tesouro Prefixado com Juros Semestrais 2037|01-01-2037": {
       "name": "Tesouro Prefixado com Juros Semestrais 2037",
       "maturityISO": "2037-01-01",
       "family": "nominal",
-      "ttmYears": 10.042436687200547
+      "ttmYears": 10.039698836413416
     },
     "Tesouro IPCA+ 2032|15-08-2032": {
       "name": "Tesouro IPCA+ 2032",
       "maturityISO": "2032-08-15",
       "family": "real",
-      "ttmYears": 5.661875427789186
+      "ttmYears": 5.6591375770020536
     },
     "Tesouro IPCA+ com Juros Semestrais 2037|15-05-2037": {
       "name": "Tesouro IPCA+ com Juros Semestrais 2037",
       "maturityISO": "2037-05-15",
       "family": "real",
-      "ttmYears": 10.40930869267625
+      "ttmYears": 10.406570841889117
     },
     "Tesouro IPCA+ 2040|15-08-2040": {
       "name": "Tesouro IPCA+ 2040",
       "maturityISO": "2040-08-15",
       "family": "real",
-      "ttmYears": 13.661875427789186
+      "ttmYears": 13.659137577002053
     },
     "Tesouro IPCA+ com Juros Semestrais 2045|15-05-2045": {
       "name": "Tesouro IPCA+ com Juros Semestrais 2045",
       "maturityISO": "2045-05-15",
       "family": "real",
-      "ttmYears": 18.409308692676248
+      "ttmYears": 18.406570841889117
     },
     "Tesouro IPCA+ 2050|15-08-2050": {
       "name": "Tesouro IPCA+ 2050",
       "maturityISO": "2050-08-15",
       "family": "real",
-      "ttmYears": 23.66050650239562
+      "ttmYears": 23.65776865160849
     },
     "Tesouro IPCA+ com Juros Semestrais 2060|15-08-2060": {
       "name": "Tesouro IPCA+ com Juros Semestrais 2060",
       "maturityISO": "2060-08-15",
       "family": "real",
-      "ttmYears": 33.661875427789184
+      "ttmYears": 33.659137577002056
     },
     "Tesouro Renda+ Aposentadoria Extra 2030|15-12-2049": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2030",
       "maturityISO": "2049-12-15",
       "family": "real",
-      "ttmYears": 22.99520876112252
+      "ttmYears": 22.99247091033539
     },
     "Tesouro Renda+ Aposentadoria Extra 2035|15-12-2054": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2035",
       "maturityISO": "2054-12-15",
       "family": "real",
-      "ttmYears": 27.994524298425734
+      "ttmYears": 27.991786447638603
     },
     "Tesouro Renda+ Aposentadoria Extra 2040|15-12-2059": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2040",
       "maturityISO": "2059-12-15",
       "family": "real",
-      "ttmYears": 32.993839835728956
+      "ttmYears": 32.99110198494182
     },
     "Tesouro Renda+ Aposentadoria Extra 2045|15-12-2064": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2045",
       "maturityISO": "2064-12-15",
       "family": "real",
-      "ttmYears": 37.9958932238193
+      "ttmYears": 37.99315537303217
     },
     "Tesouro Renda+ Aposentadoria Extra 2050|15-12-2069": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2050",
       "maturityISO": "2069-12-15",
       "family": "real",
-      "ttmYears": 42.99520876112252
+      "ttmYears": 42.992470910335385
     },
     "Tesouro Renda+ Aposentadoria Extra 2055|15-12-2074": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2055",
       "maturityISO": "2074-12-15",
       "family": "real",
-      "ttmYears": 47.99452429842574
+      "ttmYears": 47.9917864476386
     },
     "Tesouro Renda+ Aposentadoria Extra 2060|15-12-2079": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2060",
       "maturityISO": "2079-12-15",
       "family": "real",
-      "ttmYears": 52.993839835728956
+      "ttmYears": 52.99110198494182
     },
     "Tesouro Renda+ Aposentadoria Extra 2065|15-12-2084": {
       "name": "Tesouro Renda+ Aposentadoria Extra 2065",
       "maturityISO": "2084-12-15",
       "family": "real",
-      "ttmYears": 57.9958932238193
+      "ttmYears": 57.99315537303217
     },
     "Tesouro Educa+ 2027|15-12-2031": {
       "name": "Tesouro Educa+ 2027",
       "maturityISO": "2031-12-15",
       "family": "real",
-      "ttmYears": 4.993839835728953
+      "ttmYears": 4.991101984941821
     },
     "Tesouro Educa+ 2028|15-12-2032": {
       "name": "Tesouro Educa+ 2028",
       "maturityISO": "2032-12-15",
       "family": "real",
-      "ttmYears": 5.9958932238193015
+      "ttmYears": 5.993155373032169
     },
     "Tesouro Educa+ 2029|15-12-2033": {
       "name": "Tesouro Educa+ 2029",
       "maturityISO": "2033-12-15",
       "family": "real",
-      "ttmYears": 6.995208761122519
+      "ttmYears": 6.992470910335387
     },
     "Tesouro Educa+ 2030|15-12-2034": {
       "name": "Tesouro Educa+ 2030",
       "maturityISO": "2034-12-15",
       "family": "real",
-      "ttmYears": 7.994524298425736
+      "ttmYears": 7.991786447638604
     },
     "Tesouro Educa+ 2031|15-12-2035": {
       "name": "Tesouro Educa+ 2031",
       "maturityISO": "2035-12-15",
       "family": "real",
-      "ttmYears": 8.993839835728952
+      "ttmYears": 8.991101984941821
     },
     "Tesouro Educa+ 2032|15-12-2036": {
       "name": "Tesouro Educa+ 2032",
       "maturityISO": "2036-12-15",
       "family": "real",
-      "ttmYears": 9.995893223819301
+      "ttmYears": 9.99315537303217
     },
     "Tesouro Educa+ 2033|15-12-2037": {
       "name": "Tesouro Educa+ 2033",
       "maturityISO": "2037-12-15",
       "family": "real",
-      "ttmYears": 10.99520876112252
+      "ttmYears": 10.992470910335387
     },
     "Tesouro Educa+ 2034|15-12-2038": {
       "name": "Tesouro Educa+ 2034",
       "maturityISO": "2038-12-15",
       "family": "real",
-      "ttmYears": 11.994524298425736
+      "ttmYears": 11.991786447638603
     },
     "Tesouro Educa+ 2035|15-12-2039": {
       "name": "Tesouro Educa+ 2035",
       "maturityISO": "2039-12-15",
       "family": "real",
-      "ttmYears": 12.993839835728952
+      "ttmYears": 12.991101984941821
     },
     "Tesouro Educa+ 2036|15-12-2040": {
       "name": "Tesouro Educa+ 2036",
       "maturityISO": "2040-12-15",
       "family": "real",
-      "ttmYears": 13.995893223819301
+      "ttmYears": 13.99315537303217
     },
     "Tesouro Educa+ 2037|15-12-2041": {
       "name": "Tesouro Educa+ 2037",
       "maturityISO": "2041-12-15",
       "family": "real",
-      "ttmYears": 14.99520876112252
+      "ttmYears": 14.992470910335387
     },
     "Tesouro Educa+ 2038|15-12-2042": {
       "name": "Tesouro Educa+ 2038",
       "maturityISO": "2042-12-15",
       "family": "real",
-      "ttmYears": 15.994524298425736
+      "ttmYears": 15.991786447638603
     },
     "Tesouro Educa+ 2039|15-12-2043": {
       "name": "Tesouro Educa+ 2039",
       "maturityISO": "2043-12-15",
       "family": "real",
-      "ttmYears": 16.993839835728952
+      "ttmYears": 16.99110198494182
     },
     "Tesouro Educa+ 2040|15-12-2044": {
       "name": "Tesouro Educa+ 2040",
       "maturityISO": "2044-12-15",
       "family": "real",
-      "ttmYears": 17.9958932238193
+      "ttmYears": 17.99315537303217
     },
     "Tesouro Educa+ 2041|15-12-2045": {
       "name": "Tesouro Educa+ 2041",
       "maturityISO": "2045-12-15",
       "family": "real",
-      "ttmYears": 18.99520876112252
+      "ttmYears": 18.99247091033539
     },
     "Tesouro Educa+ 2042|15-12-2046": {
       "name": "Tesouro Educa+ 2042",
       "maturityISO": "2046-12-15",
       "family": "real",
-      "ttmYears": 19.994524298425734
+      "ttmYears": 19.991786447638603
     },
     "Tesouro Educa+ 2043|15-12-2047": {
       "name": "Tesouro Educa+ 2043",
       "maturityISO": "2047-12-15",
       "family": "real",
-      "ttmYears": 20.993839835728952
+      "ttmYears": 20.99110198494182
     },
     "Tesouro Educa+ 2044|15-12-2048": {
       "name": "Tesouro Educa+ 2044",
       "maturityISO": "2048-12-15",
       "family": "real",
-      "ttmYears": 21.9958932238193
+      "ttmYears": 21.99315537303217
     }
   }
 }
